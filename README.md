@@ -15,7 +15,7 @@ Este repositório contém a documentação de pré-produção: conceito do jogo,
 - [Plano de desenvolvimento](docs/ROADMAP.md)
 
 ## Direção visual provisória
-Realismo tático inspirado em Battle Royales contemporâneos, com otimização prioritária para PCs modestos. Esta direção é provisória e pode ser alterada.
+Visual mobile-first: bonito, legível e leve, com qualidade gráfica escalável para diferentes níveis de celulares. A prioridade é desempenho estável, controles por toque e partidas rápidas. Android será a plataforma inicial de referência; suporte a iOS será avaliado. 
 
 ## Motor planejado
 Unreal Engine 5. A implementação começará por um protótipo offline e evoluirá para testes multiplayer quando o núcleo de movimentação e combate estiver estável.
