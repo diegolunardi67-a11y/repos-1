@@ -1,0 +1,19 @@
+; Engine configuration file.
+; Ilha Zero - protótipo 3D leve para PCs modestos e futura adaptação mobile.
+
+config_version=4
+
+[application]
+config/name="Ilha Zero"
+run/main_scene="res://scenes/Main.tscn"
+config/description="Protótipo Battle Royale mobile-first"
+
+[display]
+window/size/width=1280
+window/size/height=720
+window/stretch/mode="2d"
+
+[rendering]
+quality/driver/driver_name="GLES2"
+quality/2d/use_pixel_snap=false
+environment/default_clear_color=Color(0.42, 0.67, 0.78, 1)
