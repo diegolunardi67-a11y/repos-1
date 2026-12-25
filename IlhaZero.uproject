@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.4",
+  "Category": "Games",
+  "Description": "Ilha Zero - prototipo Battle Royale mobile-first",
+  "Modules": [
+    {
+      "Name": "IlhaZero",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
