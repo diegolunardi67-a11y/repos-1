@@ -1,26 +1,37 @@
 # Ilha Zero: Battle Royale
 
-Projeto inicial de um jogo Battle Royale original, planejado para Unreal Engine 5.
+Projeto independente de Battle Royale de sobrevivência em uma ilha tropical isolada.
 
-## Visão
-Um Battle Royale de sobrevivência em uma ilha tropical isolada, tomada por instalações militares abandonadas, áreas urbanas em ruínas e vegetação densa. O jogador salta de uma aeronave, procura equipamentos, enfrenta outros sobreviventes e tenta permanecer dentro da zona segura até ser o último sobrevivente.
+## Direção do projeto
+- Plataforma inicial de desenvolvimento: PC Windows.
+- Hardware de referência: computador modesto, com Intel Core i5-3470, NVIDIA GT 730 4 GB DDR3 e 16 GB RAM.
+- Motor escolhido para o protótipo: Godot 3.6.3, usando renderização GLES2 para priorizar compatibilidade.
+- Direção visual: 3D mobile-first, leve e escalável. Android poderá ser avaliado depois que o protótipo estiver estável.
 
 ## Estado atual
-Este repositório contém a documentação de pré-produção e o primeiro esqueleto C++ do projeto Unreal Engine 5. O código inicial inclui um personagem em terceira pessoa com movimentação, salto, agachamento, corrida e câmera, além de GameMode e configurações iniciais de entrada mobile. **O projeto ainda não foi compilado nem testado no Unreal Editor; ainda não há mapa jogável, armas, modelos 3D, animações, multiplayer ou servidor.**
+O repositório contém documentação de design, um esqueleto anterior de Unreal Engine e um protótipo inicial separado em Godot/. O protótipo Godot já tem cena principal criada por código, cenário de teste, personagem provisório Soldado Zero, câmera em terceira pessoa e controles de movimentação, corrida e salto. **Ainda não foi aberto, executado ou validado no computador do usuário.** Não há combate, armas, loot, zona segura, bots ou multiplayer implementados.
 
-## Estrutura inicial do projeto
-- `IlhaZero.uproject`: arquivo do projeto Unreal Engine.
-- `Source/IlhaZero/`: módulo C++ e classes iniciais do personagem e GameMode.
-- `Config/`: configurações iniciais de renderização mobile e controles.
+## Como abrir o protótipo Godot
+1. Baixe Godot 3.6.3 padrão para Windows 64 bits.
+2. Extraia o arquivo ZIP.
+3. Execute Godot e escolha Importar.
+4. Selecione a pasta Godot/ deste repositório, onde está project.godot.
+5. Abra o projeto e pressione F6/F5 para executar a cena principal.
 
-## Documentos
-- [Documento de design (GDD)](docs/GDD.md)
-- [Mapa Ilha Zero](docs/MAPA.md)
-- [Personagem Soldado Zero](docs/PERSONAGEM.md)
-- [Plano de desenvolvimento](docs/ROADMAP.md)
+## Estrutura
+- Godot/: protótipo leve em Godot 3.6.3.
+- IlhaZero.uproject e Source/: rascunho anterior de Unreal Engine, não é o motor escolhido para o protótipo atual.
+- docs/GDD.md: documento de design.
+- docs/MAPA.md: regiões da Ilha Zero.
+- docs/PERSONAGEM.md: conceito do Soldado Zero.
+- docs/ROADMAP.md: etapas de desenvolvimento.
 
-## Direção visual provisória
-Visual mobile-first: bonito, legível e leve, com qualidade gráfica escalável para diferentes níveis de celulares. A prioridade é desempenho estável, controles por toque e partidas rápidas. Android será a plataforma inicial de referência; suporte a iOS será avaliado. 
+## Controles provisórios
+- W, A, S, D: movimentar.
+- Shift: correr.
+- Espaço: pular.
+- Mouse: olhar ao redor.
+- Esc: liberar o cursor.
 
-## Motor planejado
-Unreal Engine 5. A implementação começará por um protótipo offline e evoluirá para testes multiplayer quando o núcleo de movimentação e combate estiver estável.
+## Próximo marco
+Abrir e validar o protótipo no PC real. Depois corrigir erros, medir desempenho e construir o mapa em blocos simples antes de implementar combate e sistemas de Battle Royale.
