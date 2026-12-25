@@ -2,8 +2,8 @@
 
 ## 1. Resumo
 **Gênero:** Battle Royale de tiro e sobrevivência.
-**Plataforma inicial:** dispositivos móveis, com Android como referência inicial; iOS será avaliado.
-**Motor:** Unreal Engine 5, com configuração e conteúdo otimizados para mobile.
+**Plataforma inicial de desenvolvimento:** PC Windows. O jogo será projetado com visual leve e mobile-first, e Android será avaliado depois.
+**Motor atual do protótipo:** Stride 4.4+, gratuito e de código aberto. O alvo inicial é Windows; Android será avaliado após validar o protótipo local.
 **Câmera:** terceira pessoa como padrão de protótipo; avaliar primeira pessoa como opção futura.
 **Partida-alvo:**  solo, com duração inicial de teste entre 10 e 20 minutos.
 
@@ -41,7 +41,7 @@ Entrar em uma ilha isolada, improvisar equipamento com o que encontrar, escolher
 Priorizar progressão cosmética: roupas, mochilas, gestos e visuais de armas. Não vender vantagens competitivas. Monetização não faz parte do MVP.
 
 ## 8. Direção de arte e desempenho
-Direção escolhida: mobile-first. O visual deve ser atraente, com boa leitura de personagens e ambientes, mas leve o bastante para celulares de diferentes categorias. Usar materiais econômicos, texturas dimensionadas por plataforma, LODs, malhas simples, iluminação e sombras escaláveis, efeitos moderados, vegetação com densidade controlada e opções gráficas. Priorizar taxa de quadros estável, aquecimento e consumo de bateria. Evitar depender de recursos gráficos caros como requisito mínimo.
+Direção escolhida: 3D leve e mobile-first. O visual deve ser atraente, com boa leitura de personagens e ambientes, mas leve o bastante para celulares de diferentes categorias. Usar materiais econômicos, texturas dimensionadas por plataforma, LODs, malhas simples, iluminação e sombras escaláveis, efeitos moderados, vegetação com densidade controlada e opções gráficas. Priorizar taxa de quadros estável, aquecimento e consumo de bateria. Evitar depender de recursos gráficos caros como requisito mínimo.
 
 ## 9. Escopo do MVP
 - Uma área de mapa cinza (blockout) com 3 pontos de interesse, dimensionada para testes em celular.
@@ -55,3 +55,7 @@ Direção escolhida: mobile-first. O visual deve ser atraente, com boa leitura d
 
 ## 10. Fora do MVP
 Veículos, ranqueadas, clãs, passe de batalha, loja, grande variedade de armas, destruição avançada, voz e partidas com dezenas de jogadores. Esses recursos só entram após validar o núcleo do jogo.
+
+
+## 11. Limites técnicos da primeira versão
+O primeiro protótipo será offline e pequeno. Não usar assets pesados nem prometer multiplayer nesta etapa. O desempenho da GT 730 precisa ser medido na prática; manter resolução e efeitos modestos e ajustar a qualidade conforme os testes.
