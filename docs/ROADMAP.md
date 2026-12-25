@@ -5,10 +5,13 @@
 - [x] Esboçar regiões do mapa.
 - [x] Definir personagem de referência.
 - [x] Delimitar MVP.
-- [ ] Confirmar direção visual e requisitos mínimos de hardware.
+- [x] Definir direção visual mobile-first.
+- [ ] Definir faixa mínima de celulares e meta de FPS.
 
-## Fase 1: Protótipo local
-- Criar projeto Unreal Engine 5 para Windows.
+## Fase 1: Protótipo mobile local
+- Criar projeto Unreal Engine 5 com configuração mobile.
+- Definir dispositivos Android de referência, resolução-alvo e meta de FPS.
+- Configurar controles por toque e interface adaptável.
 - Configurar controle de personagem e câmera.
 - Construir blockout das três primeiras áreas.
 - Implementar uma arma, dano e alvos de teste.
@@ -18,8 +21,8 @@
 ## Fase 2: Vertical slice
 - Substituir parte do blockout por assets provisórios.
 - Ajustar iluminação, áudio e feedback de combate.
-- Medir FPS e memória em hardware de entrada.
-- Testar uma partida completa local.
+- Medir FPS, memória, temperatura e consumo de bateria em celulares de entrada e intermediários.
+- Testar uma partida completa local em dispositivos móveis.
 
 ## Fase 3: Multiplayer experimental
 - Definir arquitetura autoritativa de servidor.
