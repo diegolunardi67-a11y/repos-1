@@ -1,0 +1,57 @@
+# Game Design Document (GDD) — Ilha Zero
+
+## 1. Resumo
+**Gênero:** Battle Royale de tiro e sobrevivência.
+**Plataforma inicial:** PC Windows.
+**Motor:** Unreal Engine 5.
+**Câmera:** terceira pessoa como padrão de protótipo; avaliar primeira pessoa como opção futura.
+**Partida-alvo:**  solo, com duração inicial de teste entre 10 e 20 minutos.
+
+## 2. Fantasia do jogador
+Entrar em uma ilha isolada, improvisar equipamento com o que encontrar, escolher quando lutar ou evitar confrontos e sobreviver enquanto uma zona perigosa reduz a área jogável.
+
+## 3. Ciclo principal
+1. Entrar na sala e iniciar a partida.
+2. Saltar de uma aeronave sobre a ilha.
+3. Vasculhar edifícios e pontos de interesse em busca de armas, munição, cura e proteção.
+4. Decidir rotas e confrontos conforme a zona segura diminui.
+5. Sobreviver até ser o último jogador ou equipe.
+
+## 4. Sistemas do jogo
+- Movimento: caminhar, correr, agachar, pular e mirar.
+- Combate: disparo, recarga, troca de arma, dano e eliminação.
+- Inventário: armas, munição, itens de cura e equipamentos defensivos.
+- Loot: itens distribuídos em pontos de interesse com níveis de raridade.
+- Zona: círculo seguro que diminui em fases, com aviso visual e sonoro.
+- Partida: entrada, início, acompanhamento de sobreviventes e condição de vitória.
+
+## 5. Categorias de itens
+- Armas: curta, média e longa distância.
+- Munição: tipos associados às armas implementadas.
+- Cura: itens de recuperação gradual ou imediata.
+- Proteção: capacete e colete com níveis simples no MVP.
+- Utilidade: granadas de fumaça e ferramentas de mobilidade, para fases posteriores.
+
+## 6. Modos planejados
+- Solo: prioridade do primeiro protótipo.
+- Duplas: após validar o fluxo de partida.
+- Esquadrões: etapa posterior, com comunicação e balanceamento.
+
+## 7. Progressão e monetização
+Priorizar progressão cosmética: roupas, mochilas, gestos e visuais de armas. Não vender vantagens competitivas. Monetização não faz parte do MVP.
+
+## 8. Direção de arte e desempenho
+Direção provisória: realismo tático, atmosfera tropical pós-apocalíptica, leitura visual clara e silhuetas fáceis de identificar. Otimizar desde cedo com LODs, colisões simples, iluminação escalável, limites de efeitos e opções gráficas.
+
+## 9. Escopo do MVP
+- Uma área de mapa cinza (blockout) com 3 pontos de interesse.
+- Um personagem jogável.
+- Movimento básico e câmera.
+- Uma arma funcional com tiro, recarga e dano.
+- Itens de loot simples.
+- Zona segura funcional.
+- HUD mínimo.
+- Teste local com bots ou alvos antes de multiplayer.
+
+## 10. Fora do MVP
+Veículos, ranqueadas, clãs, passe de batalha, loja, grande variedade de armas, destruição avançada, voz e partidas com dezenas de jogadores. Esses recursos só entram após validar o núcleo do jogo.
