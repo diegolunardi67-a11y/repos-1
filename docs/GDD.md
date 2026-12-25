@@ -2,8 +2,8 @@
 
 ## 1. Resumo
 **Gênero:** Battle Royale de tiro e sobrevivência.
-**Plataforma inicial:** PC Windows.
-**Motor:** Unreal Engine 5.
+**Plataforma inicial:** dispositivos móveis, com Android como referência inicial; iOS será avaliado.
+**Motor:** Unreal Engine 5, com configuração e conteúdo otimizados para mobile.
 **Câmera:** terceira pessoa como padrão de protótipo; avaliar primeira pessoa como opção futura.
 **Partida-alvo:**  solo, com duração inicial de teste entre 10 e 20 minutos.
 
@@ -41,16 +41,16 @@ Entrar em uma ilha isolada, improvisar equipamento com o que encontrar, escolher
 Priorizar progressão cosmética: roupas, mochilas, gestos e visuais de armas. Não vender vantagens competitivas. Monetização não faz parte do MVP.
 
 ## 8. Direção de arte e desempenho
-Direção provisória: realismo tático, atmosfera tropical pós-apocalíptica, leitura visual clara e silhuetas fáceis de identificar. Otimizar desde cedo com LODs, colisões simples, iluminação escalável, limites de efeitos e opções gráficas.
+Direção escolhida: mobile-first. O visual deve ser atraente, com boa leitura de personagens e ambientes, mas leve o bastante para celulares de diferentes categorias. Usar materiais econômicos, texturas dimensionadas por plataforma, LODs, malhas simples, iluminação e sombras escaláveis, efeitos moderados, vegetação com densidade controlada e opções gráficas. Priorizar taxa de quadros estável, aquecimento e consumo de bateria. Evitar depender de recursos gráficos caros como requisito mínimo.
 
 ## 9. Escopo do MVP
-- Uma área de mapa cinza (blockout) com 3 pontos de interesse.
+- Uma área de mapa cinza (blockout) com 3 pontos de interesse, dimensionada para testes em celular.
 - Um personagem jogável.
 - Movimento básico e câmera.
 - Uma arma funcional com tiro, recarga e dano.
 - Itens de loot simples.
 - Zona segura funcional.
-- HUD mínimo.
+- HUD mínimo adaptado a telas sensíveis ao toque, com botões configuráveis.
 - Teste local com bots ou alvos antes de multiplayer.
 
 ## 10. Fora do MVP
