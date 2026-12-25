@@ -2,36 +2,48 @@
 
 Projeto independente de Battle Royale de sobrevivência em uma ilha tropical isolada.
 
-## Direção do projeto
-- Plataforma inicial de desenvolvimento: PC Windows.
-- Hardware de referência: computador modesto, com Intel Core i5-3470, NVIDIA GT 730 4 GB DDR3 e 16 GB RAM.
-- Motor escolhido para o protótipo: Godot 3.6.3, usando renderização GLES2 para priorizar compatibilidade.
-- Direção visual: 3D mobile-first, leve e escalável. Android poderá ser avaliado depois que o protótipo estiver estável.
+## Motor atual
+- **Stride 4.4+**: motor escolhido para a nova etapa, gratuito e de código aberto.
+- A pasta `Godot/` contém um protótipo antigo e separado, não é o projeto ativo.
+- A migração para Stride começou pela documentação e por um script de preparação. O projeto ainda não foi criado nem testado no PC do usuário.
 
-## Estado atual
-O repositório contém documentação de design, um esqueleto anterior de Unreal Engine e um protótipo inicial separado em Godot/. O protótipo Godot já tem cena principal criada por código, cenário de teste, personagem provisório Soldado Zero, câmera em terceira pessoa e controles de movimentação, corrida e salto. **Ainda não foi aberto, executado ou validado no computador do usuário.** Não há combate, armas, loot, zona segura, bots ou multiplayer implementados.
+## Direção do jogo
+- Plataforma de desenvolvimento inicial: PC Windows.
+- Hardware de referência informado: Intel Core i5-3470, NVIDIA GT 730 4 GB DDR3, 16 GB RAM e SSD.
+- Direção visual: 3D leve, com prioridade para leitura clara e desempenho. Android será avaliado depois que o protótipo estiver estável.
+- Gênero: Battle Royale de sobrevivência em ilha tropical/pós-apocalíptica.
 
-## Como abrir o protótipo Godot
-1. Baixe Godot 3.6.3 padrão para Windows 64 bits.
-2. Extraia o arquivo ZIP.
-3. Execute Godot e escolha Importar.
-4. Selecione a pasta Godot/ deste repositório, onde está project.godot.
-5. Abra o projeto e pressione F6/F5 para executar a cena principal.
+## Regiões do mapa
+1. Porto Abandonado
+2. Cidade Fantasma
+3. Base Militar
+4. Floresta Tropical
+5. Vila dos Pescadores
+6. Laboratório Secreto
+7. Montanha Central
+8. Aeroporto
 
-## Estrutura
-- Godot/: protótipo leve em Godot 3.6.3.
-- IlhaZero.uproject e Source/: rascunho anterior de Unreal Engine, não é o motor escolhido para o protótipo atual.
-- docs/GDD.md: documento de design.
-- docs/MAPA.md: regiões da Ilha Zero.
-- docs/PERSONAGEM.md: conceito do Soldado Zero.
-- docs/ROADMAP.md: etapas de desenvolvimento.
+## Personagem
+**Soldado Zero**: personagem adulto com uniforme tático, colete, mochila, capacete com proteção facial, luvas e botas.
 
-## Controles provisórios
-- W, A, S, D: movimentar.
-- Shift: correr.
-- Espaço: pular.
-- Mouse: olhar ao redor.
-- Esc: liberar o cursor.
+## Primeiro protótipo
+- Cena 3D pequena e leve.
+- Terreno simples, luz e câmera.
+- Um trecho de floresta e construções de teste.
+- Soldado Zero com movimentação básica.
+- Depois: tiro, alvo, loot, HUD e zona segura.
+- Multiplayer só depois de validar a experiência offline.
 
-## Próximo marco
-Abrir e validar o protótipo no PC real. Depois corrigir erros, medir desempenho e construir o mapa em blocos simples antes de implementar combate e sistemas de Battle Royale.
+## Como começar
+Consulte [docs/STRIDE_SETUP.md](docs/STRIDE_SETUP.md). O script `scripts/Setup-IlhaZero.ps1` prepara um projeto-base usando a Stride CLI, mas deve ser executado no computador do usuário. O assistente não tem acesso remoto ao Windows.
+
+## Estado de validação
+Nenhum projeto Stride foi compilado ou executado ainda. Não considerar recursos como implementados até serem abertos e testados no Game Studio.
+
+## Documentação
+- `docs/GDD.md`: visão e sistemas do jogo.
+- `docs/MAPA.md`: regiões da ilha.
+- `docs/PERSONAGEM.md`: Soldado Zero.
+- `docs/ROADMAP.md`: etapas.
+- `docs/STRIDE_SETUP.md`: instalação e criação do projeto Stride.
+- `scripts/Setup-IlhaZero.ps1`: script opcional para preparar o projeto-base.
