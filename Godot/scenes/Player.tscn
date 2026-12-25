@@ -6,6 +6,10 @@
 radius = 0.45
 height = 1.8
 
+[sub_resource type="CapsuleMesh" id=2]
+radius = 0.45
+mid_height = 0.9
+
 [node name="SoldadoZero" type="KinematicBody"]
 script = ExtResource( 1 )
 
@@ -14,10 +18,7 @@ shape = SubResource( 1 )
 
 [node name="BodyMesh" type="MeshInstance" parent="."]
 translation = Vector3( 0, 0.9, 0 )
-
-[sub_resource type="CapsuleMesh" id=2]
-radius = 0.45
-mid_height = 0.9
+mesh = SubResource( 2 )
 
 [node name="CameraPivot" type="Spatial" parent="."]
 translation = Vector3( 0, 1.5, 0 )
