@@ -6,7 +6,12 @@ Projeto inicial de um jogo Battle Royale original, planejado para Unreal Engine 
 Um Battle Royale de sobrevivência em uma ilha tropical isolada, tomada por instalações militares abandonadas, áreas urbanas em ruínas e vegetação densa. O jogador salta de uma aeronave, procura equipamentos, enfrenta outros sobreviventes e tenta permanecer dentro da zona segura até ser o último sobrevivente.
 
 ## Estado atual
-Este repositório contém a documentação de pré-produção: conceito do jogo, mapa, personagem principal e plano do MVP. **Ainda não contém um projeto Unreal Engine executável nem modelos 3D, animações ou servidores.**
+Este repositório contém a documentação de pré-produção e o primeiro esqueleto C++ do projeto Unreal Engine 5. O código inicial inclui um personagem em terceira pessoa com movimentação, salto, agachamento, corrida e câmera, além de GameMode e configurações iniciais de entrada mobile. **O projeto ainda não foi compilado nem testado no Unreal Editor; ainda não há mapa jogável, armas, modelos 3D, animações, multiplayer ou servidor.**
+
+## Estrutura inicial do projeto
+- `IlhaZero.uproject`: arquivo do projeto Unreal Engine.
+- `Source/IlhaZero/`: módulo C++ e classes iniciais do personagem e GameMode.
+- `Config/`: configurações iniciais de renderização mobile e controles.
 
 ## Documentos
 - [Documento de design (GDD)](docs/GDD.md)
