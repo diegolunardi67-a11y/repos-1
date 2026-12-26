@@ -127,7 +127,7 @@ func _create_hud() -> void:
 
     status_label = Label.new()
     status_label.position = Vector2(20, 650)
-    status_label.text = "WASD mover | Shift correr | Ctrl esquivar | Espaço pular | Q parry | E Chamas Azuis | R Concentração | F travar alvo"
+    status_label.text = "WASD mover | Shift correr | Ctrl esquivar | Espaço pular | B bloquear | Q parry | Mouse: ataques | E Chamas Azuis | R foco | F alvo"
     status_label.add_theme_font_size_override("font_size", 14)
     layer.add_child(status_label)
 
