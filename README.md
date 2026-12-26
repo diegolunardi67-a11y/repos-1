@@ -47,3 +47,4 @@ Nenhum projeto Stride foi compilado ou executado ainda. Não considerar recursos
 - `docs/ROADMAP.md`: etapas.
 - `docs/STRIDE_SETUP.md`: instalação e criação do projeto Stride.
 - `scripts/Setup-IlhaZero.ps1`: script opcional para preparar o projeto-base.
+- `.claude/skills/otimizar-pc/`: skill do Claude Code para analisar e limpar o PC sem afetar os projetos.
