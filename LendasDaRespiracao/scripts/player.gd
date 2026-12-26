@@ -153,6 +153,9 @@ func receive_damage(amount: float) -> void:
         _gain_focus(22.0)
         _camera_bump(0.09)
         return
+    if Input.is_action_pressed("block") and stamina >= 4.0:
+        stamina -= 4.0
+        amount *= 0.25
     hp = maxf(0.0, hp - amount)
     stats_changed.emit()
 
@@ -250,6 +253,7 @@ func _ensure_input_actions() -> void:
     _bind_key("sprint", KEY_SHIFT)
     _bind_key("dodge", KEY_CTRL)
     _bind_key("parry", KEY_Q)
+    _bind_key("block", KEY_B)
     _bind_key("breath_skill", KEY_E)
     _bind_key("lock_on", KEY_F)
     _bind_key("concentrate", KEY_R)
