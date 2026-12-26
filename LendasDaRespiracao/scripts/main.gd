@@ -33,6 +33,8 @@ func _process(_delta: float) -> void:
                 enemy_label.text = "ALVO: DERROTADO"
             elif enemy.neck_open:
                 enemy_label.text = "ALVO: PESCOÇO EXPOSTO! Acerte novamente."
+            elif enemy.windup_timer > 0.0:
+                enemy_label.text = "PERIGO: ataque vindo! Esquive (Ctrl) ou use Q/B."
             else:
                 enemy_label.text = "ALVO: Demônio de treino | HP %.0f" % enemy.hp
 
