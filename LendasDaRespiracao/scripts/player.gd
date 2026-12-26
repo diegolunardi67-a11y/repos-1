@@ -108,7 +108,7 @@ func _attack(damage: float, heavy: bool) -> void:
     sword_pivot.rotation = Vector3.ZERO
     swing.tween_property(sword_pivot, "rotation:z", -1.35 if not heavy else -1.8, duration * 0.45)
     swing.tween_property(sword_pivot, "rotation:z", 0.0, duration * 0.55)
-    _hit_in_front(damage * (1.25 if total_concentration else 1.0), false)
+    _hit_in_front(damage * (1.25 if total_concentration else 1.0), heavy)
     _gain_focus(12.0 if heavy else 8.0)
 
 func _hit_in_front(damage: float, neck_precision: bool) -> void:
